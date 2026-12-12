@@ -75,7 +75,7 @@ h1{overflow-wrap:break-word;font-size:clamp(1.9rem,1.2rem + 5.2vw,5.2rem);font-w
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes morph{50%{border-radius:60% 40% 35% 65%/55% 60% 40% 45%}}
 .float{position:static;padding:.5rem .9rem;border-radius:14px;border:1px solid var(--line);background:var(--card);backdrop-filter:blur(12px);font-weight:700;font-size:.85rem;box-shadow:var(--glow);display:flex;gap:.5rem;align-items:center;white-space:nowrap}
-.float i{color:var(--c)}.f1{top:6%;left:-8%}.f2{bottom:14%;right:-8%;animation-delay:-2s}.f3{bottom:-2%;left:8%;animation-delay:-3.5s}
+.float i{color:var(--c)}.f1{top:6%;left:-8%}.f2{bottom:14%;right:-8%;animation-delay:-2s}.f3{bottom:-2%;left:8%;animation-delay:-3.5s}.f4{top:6%;right:-8%;animation-delay:-1s}
 @keyframes bob{50%{transform:translateY(-12px)}}
 /* marquee */
 .marq{border-block:1px solid var(--line);background:var(--card);padding:1rem 0;overflow:hidden;white-space:nowrap}
@@ -296,6 +296,7 @@ html{overflow-x:clip}
       <div class="float f1"><i class="fa-solid fa-code"></i>Web Dev</div>
       <div class="float f2"><i class="fa-solid fa-bullhorn"></i>Marketing</div>
       <div class="float f3"><i class="fa-solid fa-clapperboard"></i>Video Editing</div>
+      <div class="float f4"><i class="fa-solid fa-gamepad"></i>Game Dev</div>
     </div>
   </div>
 </div></section>
@@ -386,7 +387,7 @@ const D = {
     profileImage:"images/profile.jpg",   // put your photo next to this file. If missing, initials "MA" show.
     mapEmbed:"" },                // paste a Google Maps embed URL to show a map (leave "" to hide)
   roles:[ {en:"CSE Undergraduate",bn:"সিএসই আন্ডারগ্র্যাজুয়েট"}, {en:"Marketing Lead",bn:"মার্কেটিং লিড"},
-          {en:"Web Developer",bn:"ওয়েব ডেভেলপার"}, {en:"Video Editor",bn:"ভিডিও এডিটর"} ],
+          {en:"Web Developer",bn:"ওয়েব ডেভেলপার"}, {en:"Game Developer",bn:"গেম ডেভেলপার"}, {en:"Video Editor",bn:"ভিডিও এডিটর"} ],
   social:[ {icon:"fa-brands fa-linkedin-in",url:"https://www.linkedin.com/in/md-ashraful120"},
            {icon:"fa-brands fa-github",url:"https://github.com"},
            {icon:"fa-brands fa-facebook-f",url:"https://www.facebook.com/ashraful120official"},
