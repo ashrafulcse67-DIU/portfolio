@@ -88,6 +88,11 @@ section.s{padding:clamp(3.5rem,8vw,7rem) 0}
 .head h2{font-size:clamp(1.6rem,1rem + 3vw,3rem);overflow-wrap:break-word;font-weight:800;letter-spacing:-.02em}
 .head p{color:var(--muted);margin-top:.5rem}
 .head::after{content:"";display:block;width:70px;height:4px;border-radius:9px;margin:1rem auto 0;background:linear-gradient(90deg,var(--a),var(--c))}
+.pg{margin-bottom:clamp(2.2rem,5vw,3.2rem)}.pg:last-child{margin-bottom:0}
+.pgh{display:flex;align-items:center;gap:.7rem;font-size:clamp(1.15rem,1rem + 1vw,1.5rem);font-weight:700;margin:0 0 1.2rem}
+.pgh::before{content:"";width:5px;height:1.2em;border-radius:9px;background:linear-gradient(var(--a),var(--c))}
+.pgh i{color:var(--a)}
+.pempty{color:var(--muted);font-size:.95rem;padding:1.1rem 1.3rem;border:1px dashed color-mix(in srgb,var(--muted) 55%,transparent);border-radius:14px}
 .grid{display:grid;gap:clamp(1rem,2.5vw,1.5rem)}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
 /* cards with spotlight */
 .card{position:relative;border-radius:24px;border:1px solid var(--line);background:var(--card);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);overflow:hidden;transition:transform .35s,border-color .35s,box-shadow .35s}
@@ -306,12 +311,12 @@ html{overflow-x:clip}
       <div class="stats">
         <div class="stat"><b data-count="7">0</b><span data-en="Semester" data-bn="সেমিস্টার">Semester</span></div>
         <div class="stat"><b data-count="3.25">0</b><span>CGPA</span></div>
-        <div class="stat"><b data-count="2">0</b><span data-en="Roles" data-bn="পদ">Roles</span></div>
+        <div class="stat"><b data-count="3">0</b><span data-en="Roles" data-bn="পদ">Roles</span></div>
       </div>
     </div>
     <div class="stack">
       <div class="card pad info rv"><div class="ico"><i class="fa-solid fa-graduation-cap"></i></div><div><h3 data-en="Education" data-bn="শিক্ষা">Education</h3><p data-en="B.Sc. in CSE, Daffodil International University&#10;HSC: BCIC College (GPA 5.00)&#10;SSC: Monipur Uchcha Vidyalaya & College (GPA 5.00)" data-bn="বি.এসসি. সিএসই, ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটি&#10;এইচএসসি: বিসিআইসি কলেজ (৫.০০)&#10;এসএসসি: মনিপুর উচ্চ বিদ্যালয় ও কলেজ (৫.০০)">.</p></div></div>
-      <div class="card pad info rv"><div class="ico"><i class="fa-solid fa-briefcase"></i></div><div><h3 data-en="Current roles" data-bn="বর্তমান পদ">Current roles</h3><p data-en="Marketing Lead at StratifyX Global&#10;Senior Marketing Executive at A2Z Gadget" data-bn="মার্কেটিং লিড, StratifyX Global&#10;সিনিয়র মার্কেটিং এক্সিকিউটিভ, A2Z Gadget">.</p></div></div>
+      <div class="card pad info rv"><div class="ico"><i class="fa-solid fa-briefcase"></i></div><div><h3 data-en="Current roles" data-bn="বর্তমান পদ">Current roles</h3><p data-en="Lead Game Developer at Nashokota Studio&#10;Marketing Lead at StratifyX Global&#10;Senior Marketing Executive at A2Z Gadget" data-bn="লিড গেম ডেভেলপার, Nashokota Studio&#10;মার্কেটিং লিড, StratifyX Global&#10;সিনিয়র মার্কেটিং এক্সিকিউটিভ, A2Z Gadget">.</p></div></div>
       <div class="card pad info rv"><div class="ico"><i class="fa-solid fa-language"></i></div><div><h3 data-en="Languages" data-bn="ভাষা">Languages</h3><p data-en="Bengali (Native)&#10;English (Professional Working)" data-bn="বাংলা (মাতৃভাষা)&#10;ইংরেজি (পেশাগত কাজের দক্ষতা)">.</p></div></div>
     </div>
   </div>
@@ -323,8 +328,8 @@ html{overflow-x:clip}
 </div></section>
 
 <section class="s" id="projects"><div class="wrap">
-  <div class="head rv"><h2 class="grad" data-en="Personal & Teamwork Projects" data-bn="ব্যক্তিগত ও টিমওয়ার্ক প্রজেক্ট">Projects</h2></div>
-  <div class="grid g3" id="projBox"></div>
+  <div class="head rv"><h2 class="grad" data-en="Projects" data-bn="প্রজেক্ট">Projects</h2></div>
+  <div id="projBox"></div>
 </div></section>
 
 <section class="s" id="clients"><div class="wrap">
@@ -397,19 +402,24 @@ const D = {
     {en:"AI",bn:"এআই",icon:"fa-robot",items:["AI Automation","n8n"]} ],
   /* FUTURE PROJECT TEMPLATE: copy one object, paste at the end (add a comma before it) */
   /* status: "live" | "progress" | "future"  (shows a badge on the card) */
+  /* PROJECT CATEGORIES: every project needs category:"academic" | "personal" | "teamwork"
+     Example: {title:"My Project",category:"academic",status:"live",en:"",bn:"",tech:["C++"],image:"images/x.jpg",live:"",code:""} */
   projects:[
-    {title:"Own Portfolio",status:"live",en:"This personal portfolio website with dark/light mode and English/Bengali support.",bn:"ডার্ক/লাইট মোড এবং ইংরেজি/বাংলা সাপোর্ট সহ আমার ব্যক্তিগত পোর্টফোলিও ওয়েবসাইট।",tech:["HTML","CSS","JavaScript"],image:"images/own.jpg",live:"#home",code:""},
-    {title:"DIU STUMATE — Student Support Web App",status:"live",en:"Brings DIU academic resources together: Website, Portal, BLC, Results, Question Bank, Cover Page and Hub.",bn:"ডিআইইউ-এর ওয়েবসাইট, পোর্টাল, BLC, রেজাল্ট, প্রশ্নব্যাংক, কভার পেজ ও হাব এক জায়গায়।",tech:["Web App","HTML","CSS","JavaScript"],image:"images/stumate.jpg",live:"https://drive.google.com/file/d/1iEc9K1C1FpYecYh_dxLtA6NWSruhYxCE/view",code:""},
-    {title:"Expensio",status:"progress",en:"Currently in progress. Details coming soon.",bn:"বর্তমানে কাজ চলছে। বিস্তারিত শীঘ্রই আসছে।",tech:[],image:"images/expensio.jpg",live:"",code:""},
-    {title:"Rootforge",status:"progress",en:"Currently in progress. Details coming soon.",bn:"বর্তমানে কাজ চলছে। বিস্তারিত শীঘ্রই আসছে।",tech:[],image:"images/rootforge.jpg",live:"",code:""},
-    {title:"BisonBank",status:"future",en:"Planned for the future. Details coming soon.",bn:"ভবিষ্যতে করার পরিকল্পনা রয়েছে। বিস্তারিত শীঘ্রই আসছে।",tech:[],image:"images/bisonbank.jpg",live:"",code:""}
-    /* FUTURE PROJECT TEMPLATE: add a comma after the last project, then paste a new {title:"",status:"progress",en:"",bn:"",tech:["",""],image:"images/x.jpg",live:"",code:""} */
+    {title:"Own Portfolio",category:"personal",status:"live",en:"This personal portfolio website with dark/light mode and English/Bengali support.",bn:"ডার্ক/লাইট মোড এবং ইংরেজি/বাংলা সাপোর্ট সহ আমার ব্যক্তিগত পোর্টফোলিও ওয়েবসাইট।",tech:["HTML","CSS","JavaScript"],image:"images/own.jpg",live:"#home",code:""},
+    {title:"DIU STUMATE — Student Support Web App",category:"personal",status:"live",en:"Brings DIU academic resources together: Website, Portal, BLC, Results, Question Bank, Cover Page and Hub.",bn:"ডিআইইউ-এর ওয়েবসাইট, পোর্টাল, BLC, রেজাল্ট, প্রশ্নব্যাংক, কভার পেজ ও হাব এক জায়গায়।",tech:["Web App","HTML","CSS","JavaScript"],image:"images/stumate.jpg",live:"https://drive.google.com/file/d/1iEc9K1C1FpYecYh_dxLtA6NWSruhYxCE/view",code:""},
+    {title:"Expensio",category:"personal",status:"progress",en:"Currently in progress. Details coming soon.",bn:"বর্তমানে কাজ চলছে। বিস্তারিত শীঘ্রই আসছে।",tech:[],image:"images/expensio.jpg",live:"",code:""},
+    {title:"Rootforge",category:"personal",status:"progress",en:"Currently in progress. Details coming soon.",bn:"বর্তমানে কাজ চলছে। বিস্তারিত শীঘ্রই আসছে।",tech:[],image:"images/rootforge.jpg",live:"",code:""},
+    {title:"BisonBank",category:"personal",status:"future",en:"Planned for the future. Details coming soon.",bn:"ভবিষ্যতে করার পরিকল্পনা রয়েছে। বিস্তারিত শীঘ্রই আসছে।",tech:[],image:"images/bisonbank.jpg",live:"",code:""}
+    /* FUTURE PROJECT TEMPLATE: add a comma after the last project, then paste a new {title:"",category:"personal",status:"progress",en:"",bn:"",tech:["",""],image:"images/x.jpg",live:"",code:""} */
   ],
   /* CLIENT PROJECTS: same format as projects. Copy a line to add more clients (add a comma between). */
   clients:[
     {title:"Client 1",en:"Client project details coming soon.",bn:"ক্লায়েন্ট প্রজেক্টের বিস্তারিত শীঘ্রই আসছে।",tech:[],image:"",live:"",code:""}
   ],
   experience:[
+    {en:"Lead Game Developer",bn:"লিড গেম ডেভেলপার",co:"Nashokota Studio",per:"2026 – Present",
+     de:"Built and iterated real-time 2D browser game mechanics and interactive features for Website Destroyer BD (WDBD), combining core gameplay logic with responsive user experience. Also worked on A2Z Gadget Dibe (2025–2026).",
+     db:"Website Destroyer BD (WDBD)-এর জন্য রিয়েল-টাইম 2D ব্রাউজার গেমের মেকানিক্স ও ইন্টারঅ্যাকটিভ ফিচার তৈরি ও উন্নত করেছি, যেখানে মূল গেমপ্লে লজিকের সাথে রেসপনসিভ ইউজার এক্সপেরিয়েন্স যুক্ত হয়েছে। এছাড়া A2Z Gadget Dibe (২০২৫–২০২৬) প্রজেক্টেও কাজ করেছি।"},
     {en:"Marketing Lead",bn:"মার্কেটিং লিড",co:"StratifyX Global",per:"2026 – Present",
      badge:{en:"Promoted",bn:"প্রমোশন পেয়েছি"},
      poster:"images/promotion.jpg",// add your poster here, e.g. "images/promotion.jpg" (delete this line to hide the poster space)
@@ -433,6 +443,10 @@ const D = {
       {name:"HP LIFE — AI for Business Professionals", file:"certificates/hp/2.jpg"},
       {name:"HP LIFE — Effective Business Websites", file:"certificates/hp/3.jpg"},
       //{name:"HP LIFE — AI for Beginners", file:"certificates/hp/1.jpg"},
+    ]},
+    {name:"GoEdu Certificates", items:[
+      // Put files in certificates/goedu/ then add lines like:
+      // {name:"Certificate title", file:"certificates/goedu/1.jpg"},
     ]},
     {name:"Microsoft Certificates", items:[
       // {name:"Microsoft Office", file:"certificates/microsoft/ms1.jpg"},
@@ -469,7 +483,6 @@ const D = {
       {name:"Gemini 4 Argon", file:"images/content/p10.jpg"},
       {name:"Birthday Poster", file:"images/content/p11.jpg"},
       {name:"NEURO MARKETING", file:"images/content/p12.jpg"},
-      {name:"6G Revolution", file:"images/content/p13.jpg"},
       // {name:"Poster title", file:"images/content/p10.jpg"},
     ]}
   ],
@@ -510,7 +523,11 @@ function render(){
   $("#marq").innerHTML=words+words;
   $("#skillsBox").innerHTML=D.skills.map(s=>`<div class="card pad rv"><div class="ico"><i class="fa-solid ${s.icon}"></i></div><h3>${esc(x(s))}</h3><div class="tags">${s.items.map(i=>`<span class="tag">${esc(i)}</span>`).join("")}</div></div>`).join("");
   const pc=p=>`<div class="card rv">${thumb(p.image,"fa-laptop-code",p.status)}<div class="pad"><h3>${esc(p.title)}</h3><p>${esc(x(p))}</p><div class="tags">${p.tech.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div><div class="acts">${p.live?`<a class="btn pri" href="${esc(p.live)}" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i>${L=="en"?"Live":"লাইভ"}</a>`:""}${p.code?`<a class="btn" href="${esc(p.code)}" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>${L=="en"?"Code":"কোড"}</a>`:""}</div></div></div>`;
-  $("#projBox").innerHTML=D.projects.map(pc).join("");
+  const PCAT=[{k:"academic",ic:"fa-graduation-cap",en:"Academic Projects",bn:"একাডেমিক প্রজেক্ট"},
+              {k:"personal",ic:"fa-user",en:"Personal Projects",bn:"ব্যক্তিগত প্রজেক্ট"},
+              {k:"teamwork",ic:"fa-people-group",en:"Teamwork Projects",bn:"টিমওয়ার্ক প্রজেক্ট"}];
+  $("#projBox").innerHTML=PCAT.map(c=>{const list=D.projects.filter(p=>(p.category||"personal")==c.k);
+    return `<div class="pg"><h3 class="pgh rv"><i class="fa-solid ${c.ic}"></i>${x(c)}</h3>${list.length?`<div class="grid g3">${list.map(pc).join("")}</div>`:`<p class="pempty">${L=="en"?"Projects coming soon.":"প্রজেক্ট শীঘ্রই আসছে।"}</p>`}</div>`}).join("");
   $("#clientBox").innerHTML=(D.clients||[]).map(pc).join("");
   $("#expBox").innerHTML=D.experience.map(e=>{
     const pos=e.poster===undefined?"":(e.poster?`<a class="poster" href="${esc(e.poster)}" target="_blank" rel="noopener"><img src="${esc(e.poster)}" alt="" loading="lazy" onerror="this.remove()"><i class="fa-solid fa-image"></i></a>`:`<div class="poster"><i class="fa-solid fa-image"></i></div>`);
