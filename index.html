@@ -405,11 +405,16 @@ const D = {
   /* PROJECT CATEGORIES: every project needs category:"academic" | "personal" | "teamwork"
      Example: {title:"My Project",category:"academic",status:"live",en:"",bn:"",tech:["C++"],image:"images/x.jpg",live:"",code:""} */
   projects:[
+    /* ===== PERSONAL ===== */
     {title:"Own Portfolio",category:"personal",status:"live",en:"This personal portfolio website with dark/light mode and English/Bengali support.",bn:"ডার্ক/লাইট মোড এবং ইংরেজি/বাংলা সাপোর্ট সহ আমার ব্যক্তিগত পোর্টফোলিও ওয়েবসাইট।",tech:["HTML","CSS","JavaScript"],image:"images/own.jpg",live:"#home",code:""},
     {title:"DIU STUMATE — Student Support Web App",category:"personal",status:"live",en:"Brings DIU academic resources together: Website, Portal, BLC, Results, Question Bank, Cover Page and Hub.",bn:"ডিআইইউ-এর ওয়েবসাইট, পোর্টাল, BLC, রেজাল্ট, প্রশ্নব্যাংক, কভার পেজ ও হাব এক জায়গায়।",tech:["Web App","HTML","CSS","JavaScript"],image:"images/stumate.jpg",live:"https://drive.google.com/file/d/1iEc9K1C1FpYecYh_dxLtA6NWSruhYxCE/view",code:""},
-    {title:"Expensio",category:"personal",status:"progress",en:"Currently in progress. Details coming soon.",bn:"বর্তমানে কাজ চলছে। বিস্তারিত শীঘ্রই আসছে।",tech:[],image:"images/expensio.jpg",live:"",code:""},
-    {title:"Rootforge",category:"personal",status:"progress",en:"Currently in progress. Details coming soon.",bn:"বর্তমানে কাজ চলছে। বিস্তারিত শীঘ্রই আসছে।",tech:[],image:"images/rootforge.jpg",live:"",code:""},
-    {title:"BisonBank",category:"personal",status:"future",en:"Planned for the future. Details coming soon.",bn:"ভবিষ্যতে করার পরিকল্পনা রয়েছে। বিস্তারিত শীঘ্রই আসছে।",tech:[],image:"images/bisonbank.jpg",live:"",code:""}
+    {title:"Website Destroyer BD (WDBD)",category:"personal",status:"live",en:"A free real-time 2D browser battle-royale game for PC and mobile, built with Nashokota Studio. Jump onto a web page, upgrade your weapon and destroy it in 60 seconds.",bn:"Nashokota Studio-র সাথে তৈরি পিসি ও মোবাইলে খেলার উপযোগী ফ্রি রিয়েল-টাইম 2D ব্রাউজার ব্যাটেল-রয়্যাল গেম। ওয়েব পেজে লাফিয়ে উঠে অস্ত্র আপগ্রেড করে ৬০ সেকেন্ডে পুরো পেজ ধ্বংস করুন।",tech:["2D Game","Browser Game","JavaScript"],image:"images/wdbd.jpg",live:"https://wd-bd.pages.dev/",code:""},
+    /* ===== ACADEMIC ===== */
+    {title:"Rootforge",category:"academic",status:"live",en:"Numerical Methods calculator that finds roots of continuous functions using the Bisection and False Position methods, with an iteration table.",bn:"বাইসেকশন ও ফলস পজিশন পদ্ধতিতে ধারাবাহিক ফাংশনের মূল নির্ণয় করার নিউমেরিক্যাল মেথডস ক্যালকুলেটর, ইটারেশন টেবিলসহ।",tech:["Numerical Methods","Web App"],image:"images/rootforge.jpg",live:"https://rootforge-mocha.vercel.app/",code:""},
+    {title:"BisonBank",category:"academic",status:"future",en:"Planned for the future. Details coming soon.",bn:"ভবিষ্যতে করার পরিকল্পনা রয়েছে। বিস্তারিত শীঘ্রই আসছে।",tech:[],image:"images/bisonbank.jpg",live:"",code:""},
+    /* ===== TEAMWORK ===== */
+    {title:"NewslensBD",category:"teamwork",status:"live",en:"A Bangla online news portal covering politics, national, international, sports, entertainment, technology and more.",bn:"রাজনীতি, জাতীয়, আন্তর্জাতিক, খেলা, বিনোদন, বিজ্ঞান ও প্রযুক্তিসহ নানা বিষয়ের বাংলা অনলাইন নিউজ পোর্টাল।",tech:["News Portal","Web"],image:"images/newslensbd.jpg",live:"https://newslensbd.com/",code:""},
+    {title:"Expensio",category:"teamwork",status:"progress",en:"Currently in progress. Details coming soon.",bn:"বর্তমানে কাজ চলছে। বিস্তারিত শীঘ্রই আসছে।",tech:[],image:"images/expensio.jpg",live:"",code:""}
     /* FUTURE PROJECT TEMPLATE: add a comma after the last project, then paste a new {title:"",category:"personal",status:"progress",en:"",bn:"",tech:["",""],image:"images/x.jpg",live:"",code:""} */
   ],
   /* CLIENT PROJECTS: same format as projects. Copy a line to add more clients (add a comma between). */
@@ -417,16 +422,16 @@ const D = {
     {title:"Client 1",en:"Client project details coming soon.",bn:"ক্লায়েন্ট প্রজেক্টের বিস্তারিত শীঘ্রই আসছে।",tech:[],image:"",live:"",code:""}
   ],
   experience:[
-    {en:"Lead Game Developer",bn:"লিড গেম ডেভেলপার",co:"Nashokota Studio",per:"2026 – Present",
-     de:"Built and iterated real-time 2D browser game mechanics and interactive features for Website Destroyer BD (WDBD), combining core gameplay logic with responsive user experience. Also worked on A2Z Gadget Dibe (2025–2026).",
-     db:"Website Destroyer BD (WDBD)-এর জন্য রিয়েল-টাইম 2D ব্রাউজার গেমের মেকানিক্স ও ইন্টারঅ্যাকটিভ ফিচার তৈরি ও উন্নত করেছি, যেখানে মূল গেমপ্লে লজিকের সাথে রেসপনসিভ ইউজার এক্সপেরিয়েন্স যুক্ত হয়েছে। এছাড়া A2Z Gadget Dibe (২০২৫–২০২৬) প্রজেক্টেও কাজ করেছি।"},
     {en:"Marketing Lead",bn:"মার্কেটিং লিড",co:"StratifyX Global",per:"2026 – Present",
      badge:{en:"Promoted",bn:"প্রমোশন পেয়েছি"},
      poster:"images/promotion.jpg",// add your poster here, e.g. "images/promotion.jpg" (delete this line to hide the poster space)
     
      de:"Handled digital marketing campaigns, promotional graphics, brand announcements, content research and video editing, bridging creative media with digital strategy.",
      db:"ডিজিটাল মার্কেটিং ক্যাম্পেইন, প্রোমোশনাল গ্রাফিক্স, ব্র্যান্ড ঘোষণা, কনটেন্ট রিসার্চ ও ভিডিও এডিটিং পরিচালনা।"},
-    {en:"Senior Marketing Executive",bn:"সিনিয়র মার্কেটিং এক্সিকিউটিভ",co:"A2Z Gadget",per:"2025 – Present",
+    {en:"Lead Game Developer",bn:"লিড গেম ডেভেলপার",co:"Nashokota Studio",per:"2026 – Present",
+     de:"Built and iterated real-time 2D browser game mechanics and interactive features for Website Destroyer BD (WDBD), combining core gameplay logic with responsive user experience.",
+     db:"Website Destroyer BD (WDBD)-এর জন্য রিয়েল-টাইম 2D ব্রাউজার গেমের মেকানিক্স ও ইন্টারঅ্যাকটিভ ফিচার তৈরি ও উন্নত করেছি, যেখানে মূল গেমপ্লে লজিকের সাথে রেসপনসিভ ইউজার এক্সপেরিয়েন্স যুক্ত হয়েছে।"},
+    {en:"Senior Marketing Executive",bn:"সিনিয়র মার্কেটিং এক্সিকিউটিভ",co:"A2Z Gadget",per:"2025 – 2026",
      de:"Managing digital promotions, online brand activities and technology-focused content.",
      db:"ডিজিটাল প্রোমোশন, অনলাইন ব্র্যান্ড কার্যক্রম ও প্রযুক্তিভিত্তিক কনটেন্ট ব্যবস্থাপনা।"} ],
   /* Each group card opens a popup with all its certificates.
@@ -436,20 +441,27 @@ const D = {
     {name:"DIU Certificates", items:[
        {name:"PromptBattle 2025", file:"certificates/diu/promptbattle.jpg"},
        {name:"NBTC Participation", file:"certificates/diu/nbtc.jpg"},
-       //{name:"NBTC Participation", file:"certificates/diu/nbtc.jpg"}, (In Future DIU Certificates Add) 
+       {name:"DIU CyberCon 2025 — AI Red Team Operation Workshop", file:"certificates/diu/cybercon.jpg"},
+       {name:"TypeTrek Face-Off Speed Typing Contest 2025", file:"certificates/diu/TypeTrek.jpg"},
+       // {name:"Certificate title", file:"certificates/diu/file.jpg"},
     ]},
     {name:"HP Certificates", items:[
       {name:"HP LIFE — AI for Beginners", file:"certificates/hp/1.jpg"},
       {name:"HP LIFE — AI for Business Professionals", file:"certificates/hp/2.jpg"},
       {name:"HP LIFE — Effective Business Websites", file:"certificates/hp/3.jpg"},
-      //{name:"HP LIFE — AI for Beginners", file:"certificates/hp/1.jpg"},
+      // {name:"Certificate title", file:"certificates/hp/file.jpg"},
     ]},
     {name:"GoEdu Certificates", items:[
-      // Put files in certificates/goedu/ then add lines like:
-      // {name:"Certificate title", file:"certificates/goedu/1.jpg"},
+      {name:"Optimization Using AI: Hill Climbing Algorithm", file:"certificates/goedu/AI.jpg"},
+      {name:"Leadership Qualities — Boss VS Leader", file:"certificates/goedu/Boss VS Leader.jpg"},
+      {name:"Become & Make A Leader: With Examples", file:"certificates/goedu/Make a leader.jpg"},
+      {name:"Basic Video Editing: Learn Within 30 Minutes", file:"certificates/goedu/Video Editing.jpg"},
+      // {name:"Certificate title", file:"certificates/goedu/file.jpg"},
     ]},
     {name:"Microsoft Certificates", items:[
-      // {name:"Microsoft Office", file:"certificates/microsoft/ms1.jpg"},
+      {name:"Unlock Productivity with AI Powered Chat", file:"certificates/microsoft/AI Powered Chat.jpg"},
+      {name:"Explore the Possibilities with Microsoft 365 Copilot", file:"certificates/microsoft/Copilot.jpg"},
+      // {name:"Certificate title", file:"certificates/microsoft/file.jpg"},
     ]}
   ],
   /* GRAPHICS GALLERY: each card opens a popup with all its designs.
